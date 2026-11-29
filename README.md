@@ -22,7 +22,8 @@ El diseño integra el modelado UML y los tres pilares de la Programación Orient
 
 ##  Diagrama de Clases UML
 
-![Diagrama de Clases UML](diagramas/diagrama_clases.png)
+![Diagrama de Clases UML](Galeria/<img width="982" height="817" alt="Captura de pantalla 2026-10-25 164427" src="https://github.com/user-attachments/assets/144cecc7-ba4f-4a7a-a132-b6c367f8fb47" />
+)
 
 ##  Instrucciones para Ejecutar el Sistema
 
