@@ -2,7 +2,7 @@
 
 Proyecto integrador desarrollado para la asignatura **Programación I: Orientada a Objetos Básica** en la **Institución Universitaria Digital de Antioquia (IU Digital)**. El sistema automatiza la administración del catálogo bibliográfico, el registro de usuarios, el control de préstamos y devoluciones, y las búsquedas aplicando encapsulamiento, herencia y polimorfismo en Java[cite: 1, 2, 3].
 
-## 📋 Características y Arquitectura del Sistema
+##  Características y Arquitectura del Sistema
 
 El diseño integra el modelado UML y los tres pilares de la Programación Orientada a Objetos:
 
@@ -14,17 +14,17 @@ El diseño integra el modelado UML y los tres pilares de la Programación Orient
   * **Dinámico (`@Override`):** Evaluación autónoma en tiempo de ejecución mediante `puedePrestar()`, `getDiasPrestamo()` y `estaDisponible()`[cite: 3].
   * **Estático (Sobrecarga):** Métodos sobrecargados en `Biblioteca` (`prestarMaterial`, `buscarPorTitulo`) y en `Prestamo` (`cerrar`)[cite: 3].
 
-## 📂 Estructura del Repositorio
+##  Estructura del Repositorio
 
 * `src/modelo/`: Código fuente completo en Java con todas las entidades y la clase de ejecución `Main.java`.
 * `diagramas/`: Diagrama de clases UML actualizado en formato imagen (`.png`) y código fuente PlantUML (`.puml`).
 * `docs/`: Documento técnico completo del proyecto integrador (`.pdf`).
 
-## 📊 Diagrama de Clases UML
+##  Diagrama de Clases UML
 
 ![Diagrama de Clases UML](diagramas/diagrama_clases.png)
 
-## 🚀 Instrucciones para Ejecutar el Sistema
+##  Instrucciones para Ejecutar el Sistema
 
 ### Requisitos previos
 * Tener instalado **Java Development Kit (JDK) 17** o superior.
