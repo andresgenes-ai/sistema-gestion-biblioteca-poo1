@@ -26,7 +26,8 @@ El sistema automatiza las operaciones de inventario, registro de lectores, prés
 
 * **Diagrama de Clases Integrado (PlantUML / PNG):<img width="2363" height="1373" alt="PlatnUML" src="https://github.com/user-attachments/assets/3cab3c1e-ee8f-4153-9c03-5f1bd1117694" />
 
-* **Diagrama Inicial (EA1 - Excalidraw):** [Ver diseño preliminar](https://excalidraw.com/#json=fSRgrs1lyOilk3tl2og-N,W1XTvHWHTZGwdVQha92aiw)[cite: 2].
+* **Diagrama Inicial (EA1 - Excalidraw):<img width="982" height="817" alt="Captura de pantalla 2026-10-25 164427" src="https://github.com/user-attachments/assets/e180eb66-7efd-4ef2-abda-fec0f8c31355" />
+
 * **Documentación Técnica Completa:** Disponible en [`docs/Proyecto_Integrador_Sistema_Biblioteca.pdf`](docs/Proyecto_Integrador_Sistema_Biblioteca.pdf).
 
 ### Sustentaciones en Video
