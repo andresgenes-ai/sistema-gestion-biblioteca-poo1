@@ -24,7 +24,8 @@ El sistema automatiza las operaciones de inventario, registro de lectores, prés
 
 ## 🏗️ Arquitectura y Diagramas UML
 
-* **Diagrama de Clases Integrado (PlantUML / PNG):** Disponible en [`diagramas/diagrama_clases_integrado.puml`](diagramas/diagrama_clases_integrado.puml) y [`diagramas/diagrama_clases_integrado.png`](diagramas/diagrama_clases_integrado.png).
+* **Diagrama de Clases Integrado (PlantUML / PNG):<img width="2363" height="1373" alt="PlatnUML" src="https://github.com/user-attachments/assets/3cab3c1e-ee8f-4153-9c03-5f1bd1117694" />
+
 * **Diagrama Inicial (EA1 - Excalidraw):** [Ver diseño preliminar](https://excalidraw.com/#json=fSRgrs1lyOilk3tl2og-N,W1XTvHWHTZGwdVQha92aiw)[cite: 2].
 * **Documentación Técnica Completa:** Disponible en [`docs/Proyecto_Integrador_Sistema_Biblioteca.pdf`](docs/Proyecto_Integrador_Sistema_Biblioteca.pdf).
 
