@@ -28,7 +28,7 @@ El sistema automatiza las operaciones de inventario, registro de lectores, prés
 
 * Diagrama Inicial (EA1 - Excalidraw):<img width="982" height="817" alt="Captura de pantalla 2026-10-25 164427" src="https://github.com/user-attachments/assets/e180eb66-7efd-4ef2-abda-fec0f8c31355" />
 
-* Documentación Técnica Completa:** Disponible en [`docs/Proyecto_Integrador_Sistema_Biblioteca.pdf`](Grupo_20_Proyecto_Integrado.docx).
+* Documentación Técnica Completa: Disponible en [`docs/Proyecto_Integrador_Sistema_Biblioteca.pdf`](Grupo_20_Proyecto_Integrado.docx).
 
 ### Sustentaciones en Video
 * **Unidad II (Encapsulamiento e Implementación):** [Ver video](https://docs.google.com/videos/d/1_j4_eTwSBMq531Xv12vwzgNhaZ14UH5tYX8IOL8len4/play?usp=sharing)[cite: 1]
